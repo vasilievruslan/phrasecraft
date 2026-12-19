@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Phrasecraft",
+  "description": "Organic English rewrites and contextual reply suggestions for text fields and Slack.",
+  "version": "1.0.0",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "background": {"service_worker":"background.js"},
+  "action": {"default_popup":"popup.html", "default_title":"Phrasecraft"},
+  "options_page":"options.html",
+  "commands": {
+    "toggle-phrasecraft": {
+      "suggested_key": {"default":"Ctrl+Shift+P","mac":"Command+Shift+P"},
+      "description":"Open Phrasecraft for the active text field"
+    }
+  },
+  "content_scripts":[
+    {
+      "matches":["https://*/*","http://*/*"],
+      "js":["content.js"],
+      "css":["content.css"],
+      "run_at":"document_idle"
+    }
+  ]
+}

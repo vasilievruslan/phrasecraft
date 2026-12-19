@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><style>
+body{width:260px;margin:0;padding:14px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;margin-bottom:12px}.mark{width:28px;height:28px;border-radius:8px;background:#6658d9;color:white;display:grid;place-items:center}label{display:flex;justify-content:space-between;align-items:center;margin:10px 0}.hint{color:#85868b;font-size:11px;line-height:1.45}button,a{box-sizing:border-box;width:100%;height:34px;border:1px solid #e5e6e8;border-radius:7px;background:white;color:#555;margin-top:8px;text-decoration:none;display:grid;place-items:center}button.primary{background:#6658d9;color:white;border:0}.row{display:flex;justify-content:space-between}.dot{color:#69a875}
+</style></head>
+<body>
+  <div class="brand"><div class="mark">P</div>Phrasecraft</div>
+  <div class="row"><span class="dot">● Active</span><span id="status" class="hint">Using smart fallback</span></div>
+  <button class="primary" id="options">AI provider settings</button>
+  <button id="pause">Pause on this page</button>
+  <div class="hint">Focus a text field, then press ⌘⇧P or Ctrl⇧P.</div>
+  <script src="popup.js"></script>
+</body>
+</html>

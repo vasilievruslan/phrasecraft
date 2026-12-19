@@ -1,0 +1,8 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Phrasecraft settings</title><style>
+body{max-width:560px;margin:48px auto;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#25262a}.card{border:1px solid #e5e6e8;border-radius:12px;padding:22px}label{display:block;font-weight:650;margin:18px 0 7px}input{width:100%;height:40px;border:1px solid #ddd;border-radius:8px;padding:0 10px}button{height:40px;border:0;border-radius:8px;background:#6658d9;color:white;padding:0 16px;margin-top:18px}.hint{color:#777;font-size:12px}.saved{color:#438956;margin-left:10px}
+</style></head><body><h1>Phrasecraft settings</h1><div class="card">
+<label>Gemini API base URL</label><input id="providerUrl" placeholder="https://generativelanguage.googleapis.com/v1beta">
+<label>Gemini API key</label><input id="apiKey" type="password" placeholder="AIza…"><div class="hint">Stored locally in browser sync storage. Avoid using a shared browser profile.</div>
+<label>Gemini model</label><input id="model" placeholder="gemini-2.5-flash">
+<button id="save">Save settings</button><span class="saved" id="saved"></span></div><script src="options.js"></script></body></html>

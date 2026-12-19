@@ -1,0 +1,1 @@
+{"name":"organic-phrase","private":true,"scripts":{"start":"python3 -m http.server 4173","dev":"python3 -m http.server 4173"}}
